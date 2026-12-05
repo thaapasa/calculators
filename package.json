@@ -12,10 +12,12 @@
     "test": "vitest run",
     "deploy": "sh script/deploy.sh",
     "clean": "rm -rf dist/",
-    "lint": "yarn lint-eslint && yarn lint-tsc",
+    "lint": "yarn lint-eslint && yarn lint-tsc && yarn lint-format",
     "lint-eslint": "eslint src",
     "lint-tsc": "tsc --noEmit",
-    "fix": "eslint --fix src"
+    "lint-format": "prettier --check \"**/*.md\"",
+    "fix": "eslint --fix src",
+    "format": "prettier --write \"**/*.md\""
   },
   "repository": {
     "type": "git",

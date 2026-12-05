@@ -1,0 +1,5 @@
+# Brilliant writes the design files, so formatting them only makes churn.
+design/
+dist/
+deploy/
+.yarn/
