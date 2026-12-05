@@ -1,0 +1,32 @@
+# Local development tasks for dekit. `mise start` runs it, see README.md.
+tasks:
+  dev/:
+  dev/client:
+    cmd: yarn start
+    ready: { tcp: 10510 }
+    autostart: true
+
+  check/:
+  check/lint:
+    type: job
+    cmd: yarn fix
+  check/format:
+    type: job
+    cmd: yarn format
+  check/typecheck:
+    type: job
+    cmd: yarn lint-tsc
+  check/test:
+    type: job
+    cmd: yarn test
+  check/test-watch:
+    cmd: yarn vitest
+
+  build:
+    type: job
+    cmd: yarn build
+
+  prod/:
+  prod/deploy:
+    type: job
+    cmd: yarn deploy

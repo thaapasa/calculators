@@ -34,9 +34,19 @@ The project uses [mise](https://mise.jdx.dev/) to install [Node.js](https://node
 [Yarn](https://yarnpkg.com/). `mise install` also installs the project dependencies.
 
 ```bash
-mise install        # Install Node, Yarn and the dependencies
+mise install        # Install Node, Yarn, dekit and the dependencies
 yarn start          # Dev server at http://localhost:10510
 ```
+
+Run `mise start` to start the local development tasks in [dekit](https://dekit.run), a process
+manager with a terminal UI. mise installs dekit, and `dekit.yaml` lists its tasks. dekit starts the
+Vite dev server at http://localhost:10510. The other tasks start only when you ask for them: the
+checks (lint with `--fix`, format, typecheck, tests and tests in watch mode), the build and the
+deploy to production.
+
+In the UI, select a task and press `s` to start it, `r` to restart it or `x` to stop it. Press `q`
+to quit, and then `d` to leave the tasks running in the background. A running dekit keeps its own
+copy of the tasks, so after you edit `dekit.yaml`, run `dekit reload --yes` to take the changes.
 
 ## Scripts
 

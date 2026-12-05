@@ -30,7 +30,7 @@ for its structure and for how it maps to the code. Code reviews skip `design/`.
 ## Commands
 
 ```bash
-mise install        # Install Node, Yarn and the project dependencies
+mise install        # Install Node, Yarn, dekit and the project dependencies
 yarn start          # Dev server on port 10510
 yarn build          # Production build (Vite)
 yarn test           # Run tests (vitest run)
@@ -41,6 +41,15 @@ yarn lint-format    # Markdown format check only (Prettier)
 yarn fix            # Auto-fix ESLint issues
 yarn format         # Format the Markdown files with Prettier
 ```
+
+## Local development tasks
+
+`mise start` runs [dekit](https://dekit.run), and `dekit.yaml` lists its tasks. When you add, rename
+or remove a server, a check or a project script, update `dekit.yaml` and the dekit section in
+`README.md` to match.
+
+dekit has a terminal UI, so don't run `mise start` yourself. Run the commands in `dekit.yaml`
+directly.
 
 ## Git
 

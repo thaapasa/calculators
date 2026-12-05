@@ -1,7 +1,14 @@
 [tools]
 node = "24"
 yarn = "4.18.1"
+# The process manager for local development. See dekit.yaml.
+dekit = "0.11.0"
 
 [hooks]
 # Install the project dependencies as part of `mise install`.
 postinstall = "yarn install --immutable"
+
+[tasks.start]
+description = "Start the dev server in dekit"
+run = "dekit"
+raw = true
