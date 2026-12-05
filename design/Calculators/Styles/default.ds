@@ -1,0 +1,181 @@
+ds:v1
+// The theme of the calculators app (laskurit.pomeranssi.fi).
+//
+// The source of truth is src/index.css in the app repo. Each color.X token
+// is the CSS variable of the same name there, such as color.primary for the
+// primary color, with the same light and dark values. When a color changes
+// in the code, change it here too, and the other way round.
+//
+// The app is a utility: white cards on a light grey page, a blue top bar,
+// and blue for the one primary action. Pink (secondary) is rare. Most text
+// is small, 12 or 14.
+//
+// DSL reference: https://brilliant.design/docs/design-system
+
+modes {
+  theme: [light, dark]
+}
+
+// Palettes for the color picker and for hover and selection tints. The
+// screens use the color.* tokens below, which hold the exact app values.
+primary:    boldness(color(#1976D2))
+secondary:  boldness(color(#E91E63))
+neutral:    boldness(color(oklch(55.6%, 0, 0)))
+
+// Tailwind palettes, for the few places where the app uses a Tailwind color
+// directly, such as text-red-500 for an error. Not for chrome.
+red:      boldness(color(oklch(63.7%, 0.237, 25.331)))
+orange:   boldness(color(oklch(70.5%, 0.213, 47.604)))
+amber:    boldness(color(oklch(76.9%, 0.188, 70.08)))
+yellow:   boldness(color(oklch(79.5%, 0.184, 86.047)))
+lime:     boldness(color(oklch(76.8%, 0.233, 130.85)))
+green:    boldness(color(oklch(72.3%, 0.219, 149.579)))
+emerald:  boldness(color(oklch(69.6%, 0.17,  162.48)))
+teal:     boldness(color(oklch(70.4%, 0.14,  182.503)))
+cyan:     boldness(color(oklch(71.5%, 0.143, 215.221)))
+sky:      boldness(color(oklch(68.5%, 0.169, 237.323)))
+blue:     boldness(color(oklch(62.3%, 0.214, 259.815)))
+indigo:   boldness(color(oklch(58.5%, 0.233, 277.117)))
+violet:   boldness(color(oklch(60.6%, 0.25,  292.717)))
+purple:   boldness(color(oklch(62.7%, 0.265, 303.9)))
+fuchsia:  boldness(color(oklch(66.7%, 0.295, 322.15)))
+pink:     boldness(color(oklch(65.6%, 0.241, 354.308)))
+rose:     boldness(color(oklch(64.5%, 0.246, 16.439)))
+slate:    boldness(color(oklch(55.4%, 0.046, 257.417)))
+gray:     boldness(color(oklch(55.1%, 0.027, 264.364)))
+zinc:     boldness(color(oklch(55.2%, 0.016, 285.938)))
+stone:    boldness(color(oklch(55.3%, 0.013, 58.071)))
+
+// The app colors, one token per CSS variable in src/index.css. The CSS
+// writes the text colors as rgba(), and here they are 8-digit hex with the
+// same alpha: 0.87 is DE, 0.5 is 80, and 0.45 is 73. The dark values are
+// set by hand in the CSS, not mirrored, so each token lists both.
+color.primary          { $default: #1976D2, dark: #1A5276 }
+color.primary-dark     { $default: #1565C0, dark: #5B9BD5 }
+color.primary-light    { $default: #42A5F5, dark: #1565C0 }
+color.secondary        { $default: #E91E63, dark: #F48FB1 }
+color.secondary-dark   { $default: #C2185B, dark: #F06292 }
+color.secondary-light  { $default: #F06292, dark: #C2185B }
+color.background       { $default: #FAFAFA, dark: #121212 }   // the page
+color.surface          { $default: #FFFFFF, dark: #1E1E1E }   // the cards
+color.border           { $default: #E0E0E0, dark: #333333 }
+color.muted            { $default: #00000080, dark: #FFFFFF80 }
+color.muted-foreground { $default: #00000073, dark: #FFFFFF73 }
+color.foreground       { $default: #000000DE, dark: #FFFFFFDE }
+color.accent           { $default: #F5F5F5, dark: #2A2A2A }
+color.destructive      { $default: #D32F2F, dark: #EF5350 }
+
+// Brilliant's own roles, pointed at the app colors so that blocks built
+// from them look like the app. Prefer the app tokens above in new work.
+color.on-surface:             color.foreground
+color.surface.container:      color.accent
+color.surface.container.high: neutral.subtle
+color.surface.hover:          color.accent
+color.surface.pressed:        neutral.subtle
+color.surface.selected:       primary.hint
+color.on-surface.selected:    color.foreground
+
+color.outline:                color.border
+color.outline.variant:        color.border
+
+color.text.primary:           color.foreground
+color.text.secondary:         color.muted
+color.text.disabled:          color.muted-foreground
+color.text.display: color.link
+color.text.display.alt:       color.secondary
+
+color.on-primary:             neutral.50     // the top bar and the primary buttons use white text
+color.primary.container:      primary.hint
+color.on-secondary:           neutral.50
+color.secondary.container:    secondary.hint
+
+color.error:                  color.destructive
+color.on-error:               neutral.50
+color.error.container:        red.hint
+
+// A shadow stays dark on a light and on a dark surface, so these take
+// absolute colors.
+color.shadow:                 neutral.950
+color.glow:                   neutral.50
+
+// Geometry. The values are the Tailwind steps that the app uses, in pixels.
+// spacing: xs 2 (p-0.5), sm 4 (p-1), md 6 (p-1.5), lg 8 (p-2), xl 12 (p-3),
+// 2xl 16 (p-4), 3xl 24 (p-6), 4xl 32 (p-8).
+spacing: tshirt(number([2, 4, 6, 8, 12, 16, 24, 32]), min: { none: 0 }, transforms: none)
+// radius: sm, md, and lg are the radius variables of the same names in
+// src/index.css. The plain `rounded` class in the app is sm.
+radius:  tshirt(number([2, 4, 6, 8, 12, 16, 24]),
+                min: { none: 0 }, max: { full: 9999 }, transforms: none)
+stroke.width: boldness(number([0.5, 0.75, 1, 1.25, 1.5, 2, 2.5, 3, 4]),
+                       min: { none: 0 }, max: { thick: 8, thicker: 16, thickest: 48 })
+visibility:   boldness(number([0.05, 0.10, 0.20, 0.40, 0.50, 0.60, 0.80, 0.90, 0.95]),
+                       min: { invisible: 0 }, max: { opaque: 1 })
+
+// Type. Inter is the only face, and the code font is the system monospace.
+// The app body text is 14 (text-sm), and most labels and values are 12
+// (text-xs). The sizes follow the Tailwind names, with md for text-base.
+// The line heights and the letter spacings are the Tailwind leading-* and
+// tracking-* steps.
+font.family:        Inter
+font.family.sans:   font.family
+font.family.mono:   Menlo
+font.size:          tshirt(number([12, 14, 16, 18, 20, 24, 30, 36]), transforms: none)
+font.weight:        boldness(number([100, 200, 300, 400, 500, 600, 700, 800, 900]))
+font.lineHeight:    looseness(number([1.0, 1.25, 1.375, 1.5, 1.625, 2.0]))
+font.letterSpacing: looseness(number([-0.05, -0.025, -0.0125, 0, 0.025, 0.1]))
+
+typography.h1:      { fontSize: font.size.lg, fontWeight: font.weight.mid,  lineHeight: font.lineHeight.normal }   // the app title in the top bar
+typography.h2:      { fontSize: font.size.md, fontWeight: font.weight.firm, lineHeight: font.lineHeight.none,
+                      letterSpacing: font.letterSpacing.snug }                                                      // a card title
+
+typography.body.lg: { fontSize: font.size.md, fontWeight: font.weight.soft, lineHeight: font.lineHeight.relaxed }
+typography.body.md: { fontSize: font.size.sm, fontWeight: font.weight.soft, lineHeight: font.lineHeight.relaxed }   // the default text
+typography.body.sm: { fontSize: font.size.xs, fontWeight: font.weight.soft, lineHeight: font.lineHeight.relaxed }
+
+typography.button:  { fontSize: font.size.sm, fontWeight: font.weight.mid,  lineHeight: font.lineHeight.normal }
+typography.input:   { fontSize: font.size.sm, fontWeight: font.weight.soft, lineHeight: font.lineHeight.normal }
+typography.label:   { fontSize: font.size.sm, fontWeight: font.weight.mid,  lineHeight: font.lineHeight.none }
+typography.caption: { fontSize: font.size.xs, fontWeight: font.weight.soft, lineHeight: font.lineHeight.normal }
+typography.code:    { fontSize: font.size.xs, fontWeight: font.weight.soft, lineHeight: font.lineHeight.normal,
+                      fontFamily: font.family.mono }
+
+// The Tailwind 4 shadows that the app uses.
+shadow.xs: [ drop(y: 1, blur: 2, color: rgba(0, 0, 0, 0.05)) ]
+shadow.sm: [
+  drop(y: 1, blur: 3, color: rgba(0, 0, 0, 0.10)),
+  drop(y: 1, blur: 2, spread: -1, color: rgba(0, 0, 0, 0.10)),
+]
+shadow.md: [
+  drop(y: 4, blur: 6, spread: -1, color: rgba(0, 0, 0, 0.10)),
+  drop(y: 2, blur: 4, spread: -2, color: rgba(0, 0, 0, 0.10)),
+]
+shadow.lg: [
+  drop(y: 10, blur: 15, spread: -3, color: rgba(0, 0, 0, 0.10)),
+  drop(y: 4,  blur: 6,  spread: -4, color: rgba(0, 0, 0, 0.10)),
+]
+
+// The color picker: hide the Tailwind palettes and pin the app colors.
+hide: red, orange, amber, yellow, lime, green, emerald, teal, cyan, sky,
+      blue, indigo, violet, purple, fuchsia, pink, rose,
+      slate, gray, zinc, stone
+pin:  color.primary, color.primary-dark, color.primary-light,
+      color.secondary, color.background, color.surface, color.border,
+      color.foreground, color.muted, color.muted-foreground,
+      color.accent, color.destructive
+
+// The stroke of a lucide icon at the app's usual 16 pixels: lucide draws a
+// 2-pixel stroke on a 24-pixel grid, so 2 × 16 / 24.
+stroke.width.icon: 1.333
+
+// Opacities that the app uses beside the visibility scale: the icons and
+// the text on the blue top bar are white at 70% (dimmed), and the line under
+// its last-value field is white at 30% (faded).
+visibility.dimmed: 0.7
+visibility.faded:  0.3
+// px-2.5 of the badge, the one 10-pixel step in the app.
+spacing.badge-x: 10
+
+// The primary color for text and icons on a card or the page: links, the
+// link button, the "Nyt" buttons, and the generate icon. The dark value is
+// lighter than the dark primary so that the text keeps its contrast.
+color.link { $default: #1976D2, dark: #64B5F6 }

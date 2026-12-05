@@ -18,6 +18,11 @@ Requirements live in `specs/`, one file per app area. See `specs/README.md` for 
 - Each spec can end with an "Open questions" section. Ask the user before you implement anything
   that depends on an open question.
 
+## Design
+
+The UI design is a Brilliant project in `design/Calculators/`. See `design/Calculators/README.md`
+for its structure and for how it maps to the code. Code reviews skip `design/`.
+
 ## Commands
 
 ```bash

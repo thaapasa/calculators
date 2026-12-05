@@ -10,6 +10,11 @@ feature that needs a backend does not belong here.
 
 The requirements for each area of the app are in [specs/](specs/README.md).
 
+## Design
+
+The UI design is a Brilliant project in `design/Calculators/`. See
+[its README](design/Calculators/README.md) for the structure and for how it maps to the code.
+
 ## Source layout
 
 ```
