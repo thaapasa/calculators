@@ -1,6 +1,6 @@
 [tools]
 node = "24"
-yarn = "4.18.1"
+yarn = "4.19.0"
 # The process manager for local development. See dekit.yaml.
 dekit = "0.11.0"
 
