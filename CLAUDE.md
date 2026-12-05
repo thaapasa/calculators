@@ -1,8 +1,9 @@
 # Calculators
 
-Browser-based calculator tools at https://laskurit.pomeranssi.fi. All calculations run client-side,
-so nothing the user types reaches a server. Keep it that way: a feature that needs a backend does
-not belong here.
+Browser-based calculator tools at https://calculators.pomeranssi.fi (English by default) and
+https://laskurit.pomeranssi.fi (Finnish by default). All calculations run client-side, so nothing
+the user types reaches a server. Keep it that way: a feature that needs a backend does not belong
+here.
 
 Read `ARCHITECTURE.md` for the source layout, the pages and how the Finnish and English routes work.
 `HOSTING.md` describes the releases and the production server.

@@ -3,7 +3,8 @@
 # Calculators
 
 A collection of handy browser-based calculator tools, live at
-[laskurit.pomeranssi.fi](https://laskurit.pomeranssi.fi).
+[calculators.pomeranssi.fi](https://calculators.pomeranssi.fi) in English and at
+[laskurit.pomeranssi.fi](https://laskurit.pomeranssi.fi) in Finnish.
 
 All calculations run locally in the browser. No data is sent to any server, so you can safely
 calculate password hashes and other sensitive values.
