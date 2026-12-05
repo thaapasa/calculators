@@ -127,16 +127,7 @@ export function WorkTimePage() {
         <div className="mx-3 my-2 text-sm text-muted-foreground italic">
           {t('page.worktime.noRows')}
         </div>
-      ) : (
-        <Item
-          className="mb-1 text-[0.8em] font-semibold uppercase text-muted-foreground"
-          labelWidth={labelWidth}
-          name={t('page.worktime.entries')}
-        >
-          <div className="ml-1 w-[8.5em]">{t('page.worktime.start')}</div>
-          <div className="w-[8.5em]">{t('page.worktime.end')}</div>
-        </Item>
-      )}
+      ) : null}
       {day.rows.map((row, i) => (
         <div key={i}>
           <Item className="my-1" labelWidth={labelWidth}>

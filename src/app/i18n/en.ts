@@ -95,9 +95,6 @@ export const en: Record<TranslationKey, string> = {
 
   'page.worktime.title': 'Work time',
   'page.worktime.subtitle': 'Daily working hours tracker',
-  'page.worktime.start': 'Start',
-  'page.worktime.entries': 'Entries',
-  'page.worktime.end': 'End',
   'page.worktime.now': 'Now',
   'page.worktime.setNow': 'Set to current time',
   'page.worktime.clockIn': 'Clock in',

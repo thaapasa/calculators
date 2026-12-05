@@ -93,9 +93,6 @@ export const fi = {
 
   'page.worktime.title': 'Työaika',
   'page.worktime.subtitle': 'Päivän työajan laskuri',
-  'page.worktime.start': 'Alku',
-  'page.worktime.entries': 'Kirjaukset',
-  'page.worktime.end': 'Loppu',
   'page.worktime.now': 'Nyt',
   'page.worktime.setNow': 'Aseta nykyinen kellonaika',
   'page.worktime.clockIn': 'Aloita',
