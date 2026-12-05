@@ -216,7 +216,7 @@ export function PipelineInput({ value, onChange, onDataChange }: PipelineInputPr
               onClick={() => handleModeChange(m.id)}
               className={`px-2 py-0.5 text-xs transition-colors ${
                 mode === m.id
-                  ? 'bg-primary text-primary-foreground'
+                  ? 'bg-primary text-white'
                   : 'text-muted-foreground hover:text-foreground hover:bg-accent'
               }`}
             >
@@ -276,7 +276,7 @@ export function PipelineInput({ value, onChange, onDataChange }: PipelineInputPr
             />
             {dragOver && (
               <div className="absolute inset-0 flex items-center justify-center rounded bg-primary/10 pointer-events-none">
-                <span className="text-sm font-medium text-primary">
+                <span className="text-sm font-medium text-link">
                   {t('pipeline.input.dropHere')}
                 </span>
               </div>

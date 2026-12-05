@@ -269,7 +269,7 @@ function TimeInput({ value, nowTitle, onChange, onNow, onCommit }: TimeInputProp
       <Button
         variant="ghost"
         size="sm"
-        className="h-6 px-1.5 text-xs text-primary"
+        className="h-6 px-1.5 text-xs text-link"
         onClick={onNow}
         title={nowTitle}
       >

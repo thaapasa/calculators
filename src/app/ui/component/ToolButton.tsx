@@ -31,7 +31,7 @@ export function ToolButton({ title, onClick, className, icon }: ToolbarProps) {
   const IconComponent = iconMap[icon] ?? PlusCircle;
   return (
     <Button variant="ghost" size="icon" title={title} onClick={onClick} className={className}>
-      <IconComponent className="text-primary" />
+      <IconComponent className="text-link" />
     </Button>
   );
 }

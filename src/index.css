@@ -7,6 +7,8 @@
   --color-primary: #1976d2;
   --color-primary-dark: #1565c0;
   --color-primary-light: #42a5f5;
+  /* The primary color for text and icons on a card or the page */
+  --color-link: #1976d2;
   --color-secondary: #e91e63;
   --color-secondary-dark: #c2185b;
   --color-secondary-light: #f06292;
@@ -29,6 +31,8 @@
   --color-primary: #1a5276;
   --color-primary-dark: #5b9bd5;
   --color-primary-light: #1565c0;
+  /* Lighter than the dark primary, so that text keeps its contrast on the dark cards */
+  --color-link: #64b5f6;
   --color-secondary: #f48fb1;
   --color-secondary-dark: #f06292;
   --color-secondary-light: #c2185b;
@@ -51,7 +55,7 @@
     @apply bg-background font-sans text-sm leading-relaxed m-0;
   }
   a {
-    @apply text-primary hover:text-primary-dark;
+    @apply text-link hover:text-primary-dark;
   }
   hr {
     @apply border-0 border-t border-border my-4;
