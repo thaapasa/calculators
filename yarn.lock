@@ -1039,18 +1039,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/jsdom@npm:^30":
-  version: 30.0.0
-  resolution: "@types/jsdom@npm:30.0.0"
-  dependencies:
-    "@types/node": "npm:*"
-    "@types/tough-cookie": "npm:*"
-    parse5: "npm:^8.0.0"
-    undici-types: "npm:^8.9.0"
-  checksum: 10c0/5489ff43ccaaaa473c1a0f10f623e6329a57234454203f557d0ff3bff28e51423b20219ff5c1c8f3d3552c862b36576c25340724b6e93d283c759b8db6868422
-  languageName: node
-  linkType: hard
-
 "@types/json-schema@npm:*, @types/json-schema@npm:^7.0.15":
   version: 7.0.15
   resolution: "@types/json-schema@npm:7.0.15"
@@ -1121,13 +1109,6 @@ __metadata:
   version: 2.0.3
   resolution: "@types/stack-utils@npm:2.0.3"
   checksum: 10c0/1f4658385ae936330581bcb8aa3a066df03867d90281cdf89cc356d404bd6579be0f11902304e1f775d92df22c6dd761d4451c804b0a4fba973e06211e9bd77c
-  languageName: node
-  linkType: hard
-
-"@types/tough-cookie@npm:*":
-  version: 4.0.5
-  resolution: "@types/tough-cookie@npm:4.0.5"
-  checksum: 10c0/68c6921721a3dcb40451543db2174a145ef915bc8bcbe7ad4e59194a0238e776e782b896c7a59f4b93ac6acefca9161fccb31d1ce3b3445cb6faa467297fb473
   languageName: node
   linkType: hard
 
@@ -1652,7 +1633,6 @@ __metadata:
     "@testing-library/react": "npm:^16.3.3"
     "@types/eslint": "npm:^9.6.1"
     "@types/jest": "npm:30.0.0"
-    "@types/jsdom": "npm:^30"
     "@types/luxon": "npm:3.7.6"
     "@types/md5": "npm:^2.3.6"
     "@types/node": "npm:26.6.11"
@@ -3469,7 +3449,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse5@npm:^8.0.0, parse5@npm:^8.1.0, parse5@npm:^8.1.1":
+"parse5@npm:^8.1.0, parse5@npm:^8.1.1":
   version: 8.1.1
   resolution: "parse5@npm:8.1.1"
   dependencies:
@@ -4232,13 +4212,6 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/2f25c74e65663c248fa1ade2b8459d9ce5372ff9dad07067310f132966ebec1d93f6c42f0baf77a6b6a7a91460463f708e6887013aaade22111037457c6b25df
-  languageName: node
-  linkType: hard
-
-"undici-types@npm:^8.9.0":
-  version: 8.14.1
-  resolution: "undici-types@npm:8.14.1"
-  checksum: 10c0/40a0792c8dc1ad9c8862f68474f766b8363d5019fb7d34d8034cac765ccb35c728dc92f694726477fe1aa2a29dd585c4a52f39d1b5c6f40fbb59b7e9dca18205
   languageName: node
   linkType: hard
 
