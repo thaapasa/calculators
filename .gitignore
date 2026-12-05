@@ -21,6 +21,7 @@ node_modules
 # Claude Code: share commands, skills and launch config; keep local state out
 .claude/settings.local.json
 .claude/worktrees/
+.mcp.json
 
 # Airlock sandbox runtime dir (airlock.toml is tracked)
 .airlock/
