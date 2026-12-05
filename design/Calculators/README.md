@@ -33,6 +33,10 @@ fallback font or at the wrong weights.
   masters, in the order that `src/app/ui/SinglePageLayout.tsx` renders them, so change a card on its
   own page canvas. The masters have the Finnish texts. A page with an English version has an
   instance named `<Page> · en`, with the texts from `src/app/i18n/en.ts` as overrides.
+- `Social preview`: the images for sharing the project: the social preview image of the GitHub
+  repository, and the LinkedIn images for links to the live site and to the repository. They show
+  copies of the English versions of the Colors, Pipeline, and Numbers pages, so they follow the
+  changes to those pages. Export them to `assets/social/`, as `assets/README.md` describes.
 - `Assets/`: the images that the canvases use: the logo and the section header images, copied from
   `public/img/`. The files for presenting the project elsewhere, such as the app icon, are in the
   `assets/` folder at the repo root.
