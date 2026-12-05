@@ -18,6 +18,10 @@ deploy
 
 coverage
 
+# Design sources and media sources, which the build doesn't read
+design
+assets
+
 *.md
 LICENSE*
 
